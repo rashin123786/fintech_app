@@ -122,10 +122,13 @@ flutter run
 
 ---
 
-## Screen Recording
+## App Details
 
-[Link to Loom / Google Drive recording]
+Screen Recording : https://drive.google.com/file/d/1P0WVnH8wtaqIyaW5xXz3a98MzMHjpygs/view?usp=sharing
+Apk link : https://drive.google.com/file/d/1eXfTOfQ_InkX9wQX8Dz0mt7RV2xphXs8/view?usp=sharing
 
 ---
+
+
 
 *Built for ThoughtBox Machine Test — May 2026*
